@@ -14,7 +14,7 @@ using System.Windows.Navigation;
 using System.Windows.Shapes;
 
 namespace ntwaizini_cyber
-{
+{//start of namespace
     /// <summary>
     /// Interaction logic for MainWindow.xaml
     /// </summary>
@@ -25,4 +25,4 @@ namespace ntwaizini_cyber
             InitializeComponent();
         }
     }
-}
+}//end of namespace
